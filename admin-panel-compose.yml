@@ -1,6 +1,6 @@
 services:
   admin-panel:
-    image: ghcr.io/clickhouse/librechat-admin-panel:latest
+    image: ghcr.io/clickhouse/librechat-admin-panel:39dded86449f679e4f56311d6b75d317cab6e3e1
     restart: always
     ports:
       - "${ADMIN_PANEL_PORT:-3081}:${ADMIN_PANEL_PORT:-3081}"

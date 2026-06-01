@@ -1,6 +1,6 @@
 services:
   librechat:
-    image: ghcr.io/danny-avila/librechat:latest
+    image: ghcr.io/danny-avila/librechat:v0.8.6
     restart: always
     ports:
       - "${LIBRECHAT_PORT:-3080}:${LIBRECHAT_PORT:-3080}"
@@ -105,7 +105,7 @@ services:
 
   # RAG API service for file uploads and retrieval
   rag_api:
-    image: ghcr.io/danny-avila/librechat-rag-api-dev-lite:latest
+    image: ghcr.io/danny-avila/librechat-rag-api-dev-lite:6233a4d991c051033ada4ce35b43023591c5e08b
     restart: always
     environment:
       - DB_HOST=vectordb
